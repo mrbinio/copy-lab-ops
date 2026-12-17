@@ -31,13 +31,13 @@
   },
   "dead_pl": [],
   "dead_en": [],
-  "error": "http 401 claude-sonnet-5 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7LTxZg9oV4YuKyyb14Z\"}",
-  "updated_at": "2026-12-17T12:57:37.569312+00:00",
-  "hunt_updated_at": "2026-12-17T12:57:37.407115+00:00",
+  "error": "http 401 claude-sonnet-5 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7MEMRaD7y943MAA7AXy\"}",
+  "updated_at": "2026-12-17T13:07:39.816971+00:00",
+  "hunt_updated_at": "2026-12-17T13:07:39.653380+00:00",
   "x_source": "error",
   "x_model": null,
   "x_error": "http 403 grok-4.6 {\"code\":\"permission-denied\",\"error\":\"Your newly created team doesn't have any credits or licenses yet. You can purchase those on https://conso",
   "x_pl": "Filtr X: błąd API. Zostają sity. Copy off.",
   "x_en": "X filter: API error. Gates stand. Copy off.",
-  "x_updated_at": "2026-12-17T12:57:37.737183+00:00"
+  "x_updated_at": "2026-12-17T13:07:39.997766+00:00"
 }
